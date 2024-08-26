@@ -14,7 +14,7 @@ I won't be able to describe the game better than the [Wikipedia article](https:/
 
 This game offers several options over the standard game described by the article:
 
-- Two more layout options other than the standard twenty eight card layout.
+- Two more layout options other than the standard twenty eight card tableau.
 - Option to start with an empty discard pile, so the player can start with any open card, or by taking a card from the stock.
 - Option do show what are the face-down cards.
 
