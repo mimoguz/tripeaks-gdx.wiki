@@ -15,7 +15,7 @@ I won't be able to describe the game better than the [Wikipedia article](https:/
 This game offers several options over the standard game described above:
 
 - Two more layout options other than the standard twenty eight card tableau.
-- Option to start with an empty discard pile, so the player can start with any open card, or by taking a card from the stock (as mentioned in the article).
+- Option to start with an empty discard pile, so the player can start with any open card or by taking a card from the stock (as mentioned in the article).
 - Option do show what are the face-down cards (as mentioned in the article).
 
 ### Game Screen
@@ -24,3 +24,14 @@ This game offers several options over the standard game described above:
 * To take a card from the stock, press the deal button at the bottom-right corner, right next to the stock pile.
 * To undo the last move, press the undo button at the bottom-left corner, just left of the discard pile.
 * The in-game menu can be accessed using the button at the top-right corner.
+
+## Options dialog
+
+* __Layout for new games:__ The tableau layout that will be used starting with the next game.
+* __Card animation:__ Short disappearing effect when the player removes a card from the tableau.
+* __Card design:__ The design of the back of the cards.
+* __Show all cards:__ Draws a small hint on the face-down cards showing their rank.
+* __Start with an empty discard pile:__ The discard pile will be empty at the start, so the player can start with any open card or by taking a card from the stock.
+* __Theme:__ UI theme.
+    - _System theme:_ Reads the current light/dark mode setting of the host OS on start and uses the 'Light' or 'Dark' theme to fit. Only works on Android.
+    - _Black:_ A theme with a solid black background, crafted for use on OLED screens.
